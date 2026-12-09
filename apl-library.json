@@ -1,20 +1,20 @@
 {
-  "name": "text2report",
-  "package": "text2report",
-  "version": "1.0.0",
-  "title": "مكتبة text2report — مكتبة text2report للغة APL للغة APL",
-  "description": "مكتبة text2report للغة APL. كلمات عربية للغة APL تلف حزمة text2report.",
-  "entry": "text2report_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "text2report"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "text2report"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-text2report"
+ "name": "text2report",
+ "package": "text2report",
+ "version": "1.0.0",
+ "title": "مكتبة text2report للغة APL",
+ "description": "مكتبة text2report للغة APL. كلمات عربية للغة APL تلف حزمة text2report.",
+ "entry": "text2report_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "text2report"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "text2report"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-text2report"
 }
