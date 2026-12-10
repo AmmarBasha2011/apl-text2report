@@ -3,7 +3,7 @@
  "package": "text2report",
  "version": "1.0.0",
  "title": "مكتبة text2report للغة APL",
- "description": "مكتبة text2report للغة APL. كلمات عربية للغة APL تلف حزمة text2report.",
+ "description": "توليد تقارير PDF من البيانات بأسماء عربية: المخطّطات والرسوم.",
  "entry": "text2report_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
